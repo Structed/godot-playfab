@@ -2,6 +2,8 @@
 extends EditorPlugin
 
 const MainPanel = preload("res://addons/godot-playfab/Scenes/PlayFabMainScreen.tscn")
+const AUTOLOAD_NAME = "PlayFabManager"
+const AUTOLOAD_PATH = "res://addons/godot-playfab/PlayFabManager.gd"
 
 var main_panel_instance
 
@@ -23,20 +25,26 @@ func _init():
 
 
 func _enter_tree():
-	add_autoload_singleton("PlayFabManager", "res://addons/godot-playfab/PlayFabManager.gd")
+	# Only add the autoload if it is missing, so project.godot is not rewritten on every editor start
+	# (Godot 4.6+ stores autoload paths added this way as uid:// paths).
+	if not ProjectSettings.has_setting("autoload/" + AUTOLOAD_NAME):
+		add_autoload_singleton(AUTOLOAD_NAME, AUTOLOAD_PATH)
 
 	main_panel_instance = MainPanel.instantiate()
 	# Add the main panel to the editor's main viewport.
-	get_editor_interface().get_editor_main_screen().add_child(main_panel_instance)
+	EditorInterface.get_editor_main_screen().add_child(main_panel_instance)
 	# Hide the main panel. Very much required.
 	_make_visible(false)
 
 
 func _exit_tree():
-	remove_autoload_singleton("PlayFabManager")
-
 	if main_panel_instance:
 		main_panel_instance.queue_free()
+
+
+func _disable_plugin():
+	remove_autoload_singleton(AUTOLOAD_NAME)
+
 
 func _has_main_screen():
 	return true
