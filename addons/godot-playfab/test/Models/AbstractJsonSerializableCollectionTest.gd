@@ -41,6 +41,19 @@ func test_to_dict_returns_array():
 	assert_bool(dict is Array).is_true()
 
 
+func test_to_dict_serializes_collection_property_as_array():
+	var request = WriteEventsRequest.new()
+	var event = EventContents.new()
+	event.Name = "event_name"
+	request.Events.append(event)
+
+	var dict = request.to_dict()
+
+	assert_bool(dict["Events"] is Array).is_true()
+	assert_int(dict["Events"].size()).is_equal(1)
+	assert_str(dict["Events"][0]["Name"]).is_equal("event_name")
+
+
 func test_from_dict_serializes_items():
 	var data = [
 		{

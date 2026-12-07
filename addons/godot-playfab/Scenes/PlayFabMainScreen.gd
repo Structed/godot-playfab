@@ -5,7 +5,7 @@ var editor_resource_filesystem_cached
 
 func _ready():
 	# Needed, so can ater refresh the "FileSystem" panel of the Editor
-	editor_resource_filesystem_cached = EditorPlugin.new().get_editor_interface().get_resource_filesystem()
+	editor_resource_filesystem_cached = EditorInterface.get_resource_filesystem()
 
 func _on_SaveModel_pressed():
 	

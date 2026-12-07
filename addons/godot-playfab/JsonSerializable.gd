@@ -12,8 +12,9 @@ func _get_type_for_property(property_name: String):
 	return ""
 
 # Marshals an object - recursively - into a dictionary
-# @returns Dictionary - A Dictionary representation of this object instance
-func to_dict() -> Dictionary:
+# Typed as Variant, because `AbstractJsonSerializableCollection` overrides it to return an Array.
+# @returns Variant - A Dictionary representation of this object instance (an Array for collections)
+func to_dict() -> Variant:
 
 	var dict = {}
 	var props = get_property_list()

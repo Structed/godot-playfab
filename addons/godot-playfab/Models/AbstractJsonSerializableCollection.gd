@@ -38,7 +38,7 @@ func clear():
 # The method name is only `to_dict` to keep the API compatible with `JsonSerializable`
 # The return value is an ARRAY!
 # @returns Array: An array of all the Dictionaries, marshaled from objects inheriting from `JsonSerializable`
-func to_dict():
+func to_dict() -> Array:
 	var index = 0
 	var dict = []	# Actually, Array of items! It's called dict to keep the API compatible with JsonSerializable
 	for item in _Items:
