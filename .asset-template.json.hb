@@ -1,5 +1,6 @@
 {
   "version_string": "{{ env.version }}",
+  "godot_version": "4.7",
   "download_commit": "{{ env.GITHUB_SHA }}",
   "browse_url": "{{ context.repository.html_url }}",
   "issues_url": "{{ context.repository.html_url }}/issues",

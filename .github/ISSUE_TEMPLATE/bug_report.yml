@@ -25,7 +25,7 @@ body:
       description: >
         Specify the Git commit hash if using a development or non-official build.
         If you use a custom build, please test if your issue is reproducible in official builds too.
-      placeholder: v4.3.stable.official [77dcf97d8]
+      placeholder: v4.7.2.stable.official [ed1daf0bf]
     validations:
       required: true
 

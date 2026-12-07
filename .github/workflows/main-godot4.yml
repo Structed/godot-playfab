@@ -38,17 +38,9 @@ jobs:
       matrix:
         include:
           - os: ubuntu-latest
-            godot-version: '4.3'
+            godot-version: '4.7'
             godot-status: 'stable'
-            gdunit-version: 'v5.1'
-          - os: ubuntu-latest
-            godot-version: '4.4'
-            godot-status: 'stable'
-            gdunit-version: 'v5.1'
-          - os: ubuntu-latest
-            godot-version: '4.5'
-            godot-status: 'stable'
-            gdunit-version: 'master'
+            gdunit-version: 'installed'
 
     permissions:
       actions: write
@@ -62,7 +54,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: "🧪 Run Unit Tests on Godot version ${{ matrix.godot-version }}"
-        uses: MikeSchulze/gdUnit4-action@v1.1.6
+        uses: godot-gdunit-labs/gdUnit4-action@v1.4.3
         with:
           godot-version: ${{ matrix.godot-version }}
           godot-status: ${{ matrix.godot-status }}

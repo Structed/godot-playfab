@@ -6,9 +6,7 @@
 
 
 [![Discord](https://img.shields.io/discord/1020665079668166677?color=rgb%2888%2C%20101%2C%20242%29&label=Discord&logo=discord)](https://discord.gg/7K7q2YuNXe)
-![Godot Version - 4.3](https://img.shields.io/badge/Godot_Version-4.3-2ea44f?logo=godotengine)
-![Godot Version - 4.4](https://img.shields.io/badge/Godot_Version-4.4-2ea44f?logo=godotengine)
-![Godot Version - 4.5](https://img.shields.io/badge/Godot_Version-4.5-2ea44f?logo=godotengine)
+![Godot Version - 4.7](https://img.shields.io/badge/Godot_Version-4.7-2ea44f?logo=godotengine)
 
 
 
@@ -19,6 +17,8 @@ is a [PlayFab](https://playfab.com) addon for the [Godot Engine](https://godoten
 2. A Godot Editor integration to administer your game
 
 > **Note:**
+>   godot-playfab requires **Godot 4.7** or newer. For older Godot 4 versions, use a [previous release](https://github.com/Structed/godot-playfab/releases).
+>
 >   If you are looking for the Godot 3 version, you can use a [legacy version of godot-playfab for Godot 3!](https://github.com/Structed/godot-playfab/tree/godot3)
 
 ## Motivation
