@@ -1,44 +1,44 @@
-[gd_scene load_steps=2 format=3 uid="uid://cjwc8vcfhmq7o"]
+[gd_scene format=3 uid="uid://cjwc8vcfhmq7o"]
 
 [ext_resource type="Script" uid="uid://cguah18gmywtm" path="res://Scenes/RequestBuilder.gd" id="1"]
 
-[node name="VBoxContainer" type="VBoxContainer"]
+[node name="VBoxContainer" type="VBoxContainer" unique_id=2107738581]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 script = ExtResource("1")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="."]
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1231862155]
 layout_mode = 2
 
-[node name="PathLabel" type="Label" parent="HBoxContainer"]
+[node name="PathLabel" type="Label" parent="HBoxContainer" unique_id=253091481]
 layout_mode = 2
 size_flags_vertical = 6
 text = "Path3D:"
 
-[node name="PathInput" type="LineEdit" parent="HBoxContainer"]
+[node name="PathInput" type="LineEdit" parent="HBoxContainer" unique_id=800470621]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 placeholder_text = "/Client/GetTitleData"
 
-[node name="TableContainer" type="VBoxContainer" parent="."]
+[node name="TableContainer" type="VBoxContainer" parent="." unique_id=286969245]
 layout_mode = 2
 
-[node name="AddLineButton" type="Button" parent="."]
+[node name="AddLineButton" type="Button" parent="." unique_id=1605748759]
 layout_mode = 2
 text = "Add Body Parameter Line"
 
-[node name="SubmitButton" type="Button" parent="."]
+[node name="SubmitButton" type="Button" parent="." unique_id=275436643]
 layout_mode = 2
 text = "Submit"
 
-[node name="Response" type="RichTextLabel" parent="."]
+[node name="Response" type="RichTextLabel" parent="." unique_id=279856759]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="BackButton" type="Button" parent="."]
+[node name="BackButton" type="Button" parent="." unique_id=230984515]
 layout_mode = 2
 text = "Back"
 

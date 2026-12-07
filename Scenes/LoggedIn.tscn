@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://c3fgnwtggvmq3"]
+[gd_scene format=3 uid="uid://c3fgnwtggvmq3"]
 
 [ext_resource type="Script" uid="uid://dufooodnlpfjn" path="res://Scenes/LoggedIn.gd" id="1"]
 
-[node name="Control" type="Control"]
+[node name="Control" type="Control" unique_id=1307276953]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,114 +11,114 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="."]
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=600257583]
 layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
 
-[node name="LoginResultContainer" type="VBoxContainer" parent="VBoxContainer"]
+[node name="LoginResultContainer" type="VBoxContainer" parent="VBoxContainer" unique_id=386801197]
 visible = false
 layout_mode = 2
 
-[node name="AccountPlayerId" type="HBoxContainer" parent="VBoxContainer/LoginResultContainer"]
+[node name="AccountPlayerId" type="HBoxContainer" parent="VBoxContainer/LoginResultContainer" unique_id=1780795179]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/LoginResultContainer/AccountPlayerId"]
+[node name="Label" type="Label" parent="VBoxContainer/LoginResultContainer/AccountPlayerId" unique_id=335396011]
 layout_mode = 2
 text = "login_result.PlayFabId (Account Player Id)"
 
-[node name="Edit" type="LineEdit" parent="VBoxContainer/LoginResultContainer/AccountPlayerId"]
+[node name="Edit" type="LineEdit" parent="VBoxContainer/LoginResultContainer/AccountPlayerId" unique_id=158877728]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="TitlePlayerId" type="HBoxContainer" parent="VBoxContainer/LoginResultContainer"]
+[node name="TitlePlayerId" type="HBoxContainer" parent="VBoxContainer/LoginResultContainer" unique_id=439390889]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/LoginResultContainer/TitlePlayerId"]
+[node name="Label" type="Label" parent="VBoxContainer/LoginResultContainer/TitlePlayerId" unique_id=835929489]
 layout_mode = 2
 text = "login_result.InfoResultPayload.AccountInfo.TitleInfo.TitlePlayerAccount.Id(Title Player Id)"
 
-[node name="Edit" type="LineEdit" parent="VBoxContainer/LoginResultContainer/TitlePlayerId"]
+[node name="Edit" type="LineEdit" parent="VBoxContainer/LoginResultContainer/TitlePlayerId" unique_id=1553166428]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="TitlePlayerName" type="HBoxContainer" parent="VBoxContainer/LoginResultContainer"]
+[node name="TitlePlayerName" type="HBoxContainer" parent="VBoxContainer/LoginResultContainer" unique_id=1587427574]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/LoginResultContainer/TitlePlayerName"]
+[node name="Label" type="Label" parent="VBoxContainer/LoginResultContainer/TitlePlayerName" unique_id=832895627]
 layout_mode = 2
 text = "login_result.InfoResultPayload.AccountInfo.TitleInfo.DisplayName (Title Player Name)"
 
-[node name="Edit" type="LineEdit" parent="VBoxContainer/LoginResultContainer/TitlePlayerName"]
+[node name="Edit" type="LineEdit" parent="VBoxContainer/LoginResultContainer/TitlePlayerName" unique_id=1588748269]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="SessionTicket" type="HBoxContainer" parent="VBoxContainer/LoginResultContainer"]
+[node name="SessionTicket" type="HBoxContainer" parent="VBoxContainer/LoginResultContainer" unique_id=1042593183]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/LoginResultContainer/SessionTicket"]
+[node name="Label" type="Label" parent="VBoxContainer/LoginResultContainer/SessionTicket" unique_id=2072831307]
 layout_mode = 2
 text = "login_result.SessionTicket"
 
-[node name="Edit" type="LineEdit" parent="VBoxContainer/LoginResultContainer/SessionTicket"]
+[node name="Edit" type="LineEdit" parent="VBoxContainer/LoginResultContainer/SessionTicket" unique_id=813447659]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="EntityToken" type="HBoxContainer" parent="VBoxContainer/LoginResultContainer"]
+[node name="EntityToken" type="HBoxContainer" parent="VBoxContainer/LoginResultContainer" unique_id=1281293224]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/LoginResultContainer/EntityToken"]
+[node name="Label" type="Label" parent="VBoxContainer/LoginResultContainer/EntityToken" unique_id=1855495793]
 layout_mode = 2
 text = "login_result.EntityToken.EntityToken"
 
-[node name="Edit" type="LineEdit" parent="VBoxContainer/LoginResultContainer/EntityToken"]
+[node name="Edit" type="LineEdit" parent="VBoxContainer/LoginResultContainer/EntityToken" unique_id=1660571051]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="EntityType" type="HBoxContainer" parent="VBoxContainer/LoginResultContainer"]
+[node name="EntityType" type="HBoxContainer" parent="VBoxContainer/LoginResultContainer" unique_id=1213459902]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/LoginResultContainer/EntityType"]
+[node name="Label" type="Label" parent="VBoxContainer/LoginResultContainer/EntityType" unique_id=1626128503]
 layout_mode = 2
 text = "login_result.EntityToken.Entity.Type"
 
-[node name="Edit" type="LineEdit" parent="VBoxContainer/LoginResultContainer/EntityType"]
+[node name="Edit" type="LineEdit" parent="VBoxContainer/LoginResultContainer/EntityType" unique_id=1546875878]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="EntityId" type="HBoxContainer" parent="VBoxContainer/LoginResultContainer"]
+[node name="EntityId" type="HBoxContainer" parent="VBoxContainer/LoginResultContainer" unique_id=1599875540]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="VBoxContainer/LoginResultContainer/EntityId"]
+[node name="Label" type="Label" parent="VBoxContainer/LoginResultContainer/EntityId" unique_id=1498970157]
 layout_mode = 2
 text = "login_result.EntityToken.Entity.Id"
 
-[node name="Edit" type="LineEdit" parent="VBoxContainer/LoginResultContainer/EntityId"]
+[node name="Edit" type="LineEdit" parent="VBoxContainer/LoginResultContainer/EntityId" unique_id=2111542581]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="GetTitleDataButton" type="Button" parent="VBoxContainer"]
+[node name="GetTitleDataButton" type="Button" parent="VBoxContainer" unique_id=2048036895]
 layout_mode = 2
 text = "Get Title Data"
 
-[node name="EventsPlayStream" type="Button" parent="VBoxContainer"]
+[node name="EventsPlayStream" type="Button" parent="VBoxContainer" unique_id=1983908514]
 layout_mode = 2
 text = "Events & PlayStream API"
 
-[node name="RequestBuilder" type="Button" parent="VBoxContainer"]
+[node name="RequestBuilder" type="Button" parent="VBoxContainer" unique_id=2029856054]
 layout_mode = 2
 text = "Request Builder"
 
-[node name="Response" type="RichTextLabel" parent="VBoxContainer"]
+[node name="Response" type="RichTextLabel" parent="VBoxContainer" unique_id=1091002476]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="MainMenuButton" type="Button" parent="VBoxContainer"]
+[node name="MainMenuButton" type="Button" parent="VBoxContainer" unique_id=1135048062]
 layout_mode = 2
 text = "Back to Main Menu"
 
-[node name="LogoutButton" type="Button" parent="VBoxContainer"]
+[node name="LogoutButton" type="Button" parent="VBoxContainer" unique_id=255447522]
 layout_mode = 2
 text = "Logout"
 

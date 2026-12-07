@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://cbifceniojbn0"]
+[gd_scene format=3 uid="uid://cbifceniojbn0"]
 
 [ext_resource type="Script" uid="uid://ccm67nfy2wkxb" path="res://Scenes/Main.gd" id="1"]
 
-[node name="Control" type="Control"]
+[node name="Control" type="Control" unique_id=620345994]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -10,7 +10,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Main" type="HBoxContainer" parent="."]
+[node name="Main" type="HBoxContainer" parent="." unique_id=1461856560]
 layout_mode = 0
 anchor_left = 0.5
 anchor_top = 0.5
@@ -22,13 +22,13 @@ offset_right = 232.5
 offset_bottom = 46.0
 script = ExtResource("1")
 
-[node name="Register" type="Button" parent="Main"]
+[node name="Register" type="Button" parent="Main" unique_id=1918695167]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 text = "Register"
 
-[node name="Login" type="Button" parent="Main"]
+[node name="Login" type="Button" parent="Main" unique_id=546430329]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
